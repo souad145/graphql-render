@@ -1,0 +1,24 @@
+{
+  "name": "graphql-gateway",
+  "version": "1.0.0",
+  "description": "GraphQL Gateway for Student/Course Microservices",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "apollo-server": "^3.13.0",
+    "apollo-server-express": "^3.13.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "graphql": "^16.12.0",
+    "node-fetch": "^3.3.2",
+    "dataloader": "^2.2.3",
+    "node-fetch-retry": "^2.0.1",
+    "p-retry": "^7.1.0"
+  }
+}
